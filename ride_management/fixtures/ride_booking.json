@@ -1,0 +1,101 @@
+[
+ {
+  "booking_date": "2025-09-01",
+  "customer": "Demo-Customer 1",
+  "customer_name": "Demo-Customer 1",
+  "docstatus": 0,
+  "doctype": "Ride Booking",
+  "estimated_km": 10.0,
+  "make": "Demo",
+  "mobile_number": "98987878767",
+  "modified": "2025-09-19 17:27:56.869343",
+  "name": "Ride 1-2025 - 0001",
+  "price_per_km": 22.0,
+  "return_date": "2025-09-30",
+  "services": [
+   {
+    "amount": 1500.0,
+    "parent": "Ride 1-2025 - 0001",
+    "parentfield": "services",
+    "parenttype": "Ride Booking",
+    "service": "Tourist Guides"
+   }
+  ],
+  "total_amount": 1720.0,
+  "type": "Long Ride",
+  "vehicle_ride": "Ride 1"
+ },
+ {
+  "booking_date": "2025-09-01",
+  "customer": "Demo Customer - 2",
+  "customer_name": "Demo Customer - 2",
+  "docstatus": 0,
+  "doctype": "Ride Booking",
+  "estimated_km": 15.0,
+  "make": "Demo 2",
+  "mobile_number": null,
+  "modified": "2025-09-19 17:28:45.410156",
+  "name": "Ride-2-2025 - 0002",
+  "price_per_km": 25.0,
+  "return_date": "2025-09-15",
+  "services": [
+   {
+    "amount": 1500.0,
+    "parent": "Ride-2-2025 - 0002",
+    "parentfield": "services",
+    "parenttype": "Ride Booking",
+    "service": "Tourist Guides"
+   },
+   {
+    "amount": 1000.0,
+    "parent": "Ride-2-2025 - 0002",
+    "parentfield": "services",
+    "parenttype": "Ride Booking",
+    "service": "Travel Insurance"
+   }
+  ],
+  "total_amount": 2875.0,
+  "type": "Short Ride",
+  "vehicle_ride": "Ride-2"
+ },
+ {
+  "booking_date": "2025-09-01",
+  "customer": "Demo-Customer 1",
+  "customer_name": "Demo-Customer 1",
+  "docstatus": 0,
+  "doctype": "Ride Booking",
+  "estimated_km": 20.0,
+  "make": "Demo 3",
+  "mobile_number": "98987878767",
+  "modified": "2025-09-19 17:29:23.161237",
+  "name": "Ride 3-2025 - 0003",
+  "price_per_km": 30.0,
+  "return_date": "2025-09-10",
+  "services": [
+   {
+    "amount": 1500.0,
+    "parent": "Ride 3-2025 - 0003",
+    "parentfield": "services",
+    "parenttype": "Ride Booking",
+    "service": "Tourist Guides"
+   },
+   {
+    "amount": 500.0,
+    "parent": "Ride 3-2025 - 0003",
+    "parentfield": "services",
+    "parenttype": "Ride Booking",
+    "service": "Wi-fi Access"
+   },
+   {
+    "amount": 1000.0,
+    "parent": "Ride 3-2025 - 0003",
+    "parentfield": "services",
+    "parenttype": "Ride Booking",
+    "service": "Travel Insurance"
+   }
+  ],
+  "total_amount": 3600.0,
+  "type": "Mid Ride",
+  "vehicle_ride": "Ride 3"
+ }
+]

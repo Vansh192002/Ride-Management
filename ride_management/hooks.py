@@ -5,6 +5,14 @@ app_description = "Ride Management App"
 app_email = "ts@gmail.com"
 app_license = "mit"
 
+
+fixtures = [
+    {"dt" : "Vehicle Ride"},
+    {"dt" : "Ride Add On"},
+    {"dt" : "Ride Booking"},
+    {"dt" : "Customer"},
+    {"dt" : "Item"},
+    ]
 # Apps
 # ------------------
 

@@ -1,0 +1,32 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Vehicle Ride",
+  "image": "/private/files/Abu Baker .jpeg",
+  "make": "Demo",
+  "modified": "2025-09-19 17:02:22.436934",
+  "name": "Ride 1",
+  "price_per_km": 22.0,
+  "type": "Long Ride"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Vehicle Ride",
+  "image": "/private/files/Chala.jpg",
+  "make": "Demo 2",
+  "modified": "2025-09-19 17:03:00.475775",
+  "name": "Ride-2",
+  "price_per_km": 25.0,
+  "type": "Short Ride"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Vehicle Ride",
+  "image": "/private/files/Hazrat Bilal .jpeg",
+  "make": "Demo 3",
+  "modified": "2025-09-19 17:03:31.191354",
+  "name": "Ride 3",
+  "price_per_km": 30.0,
+  "type": "Mid Ride"
+ }
+]
